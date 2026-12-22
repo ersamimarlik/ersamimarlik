@@ -53,7 +53,7 @@ const LANG = {
     /* Hakkımızda Tanıtım */
     about_title: 'Ersa Mimarlık Hakkında',
     about_lead:  'Mimari proje ve uygulamayı tek çatıda buluşturan yeni bir mimarlık ofisi',
-    about_p1:    'Ersa Mimarlık, 2025 yılında Başakşehir’de yüksek mimar İmren Demir tarafından kurulmuştur. Cam balkon, giyotin ve cephe sistemlerindeki saha deneyimini ruhsat ve uygulama projesi tecrübesiyle birleştiren ofisimiz, tasarımdan uygulamaya tek elden hizmet vermeyi hedefler.',
+    about_p1:    'Ersa Mimarlık, 2025 yılında Başakşehir’de Yüksek Mimar İmren Demir tarafından kurulmuştur. Cam balkon, giyotin ve cephe sistemlerindeki saha deneyimini ruhsat ve uygulama projesi tecrübesiyle birleştiren ofisimiz, tasarımdan uygulamaya tek elden hizmet vermeyi hedefler.',
     about_p2:    'Ofisimiz; konut ve ticari yapılar için mimari proje, ruhsat çizimi ve 3D modelleme hizmetini, projeyle uyumlu doğrama ve cam sistemleri uygulamasıyla birlikte sunmaktadır.',
     about_badge: 'Kuruluş<br>Yılı',
     feat1: 'Plan & Proje Çizimi',
@@ -92,7 +92,7 @@ const LANG = {
 
     /* Hakkımızda sayfası */
     about_story_title:   'Firmamızın Hikayesi',
-    about_story_p1:      'Ersa Mimarlık, 2025 yılında Başakşehir’de yüksek mimar İmren Demir tarafından kurulmuştur. Sabahattin Zaim Üniversitesi’nde mimarlık lisansını tamamlayan, Yıldız Teknik Üniversitesi’nde yüksek lisans eğitimi alan İmren Demir; cam balkon, giyotin ve cephe sistemlerindeki saha deneyimini ruhsat ve uygulama projesi tecrübesiyle birleştirerek ofisi kurmuştur.',
+    about_story_p1:      'Ersa Mimarlık, 2025 yılında Başakşehir’de Yüksek Mimar İmren Demir tarafından kurulmuştur. Sabahattin Zaim Üniversitesi’nde mimarlık lisansını tamamlayan, Yıldız Teknik Üniversitesi’nde yüksek lisans eğitimi alan İmren Demir; cam balkon, giyotin ve cephe sistemlerindeki saha deneyimini ruhsat ve uygulama projesi tecrübesiyle birleştirerek ofisi kurmuştur.',
     about_story_p2:      'Ofisimiz; konut ve ticari yapılar için mimari proje, ruhsat çizimi ve 3D modelleme hizmetini, projeyle uyumlu doğrama ve cam sistemleri uygulamasıyla birlikte sunmaktadır.',
     about_story_p3:      'Uygulama alanında; giyotin cam, cam balkon, alüminyum doğrama, cam cephe sistemleri, ofis bölmeleri, kapı ve pencere ile kış bahçesi işleri yapılmaktadır.',
     about_story_p4:      'Mimari hizmetler kapsamında; plan, proje ve ruhsat çizimleri ile birlikte 3D modelleme hizmetleri sunulmaktadır.',
@@ -108,7 +108,7 @@ const LANG = {
     /* Hizmetler sayfası */
     services_page_title: 'Hizmetler & Uygulamalar',
     mimari_cat_title: 'Mimari Proje & Tasarım',
-    mimari_cat_desc:  'Yüksek mimar İmren Demir öncülüğünde kapsamlı mimari çizim ve danışmanlık hizmetleri.',
+    mimari_cat_desc:  'Yüksek Mimar İmren Demir öncülüğünde kapsamlı mimari çizim ve danışmanlık hizmetleri.',
     uygulama_cat_title: 'Uygulama Hizmetleri',
     uygulama_cat_desc:  'Cam, alüminyum ve cephe sistemlerinde projeyle uyumlu, profesyonel uygulama.',
     app_gallery_title: 'Uygulama Galerimiz',
