@@ -10,7 +10,7 @@ const SOCIAL = {
   instagram: 'https://www.instagram.com/ersamimarlik/',
   linkedin:  'https://www.linkedin.com/in/imren-demir',
   youtube:   'https://www.youtube.com/channel/UCO8PTYkFHhSlKXVBCp771zQ',
-  whatsapp:  'https://wa.me/905323517791'   /* WhatsApp: 0532 351 77 91 */
+  whatsapp:  'https://wa.me/905398537970'   /* WhatsApp: 0539 853 79 70 */
 };
 
 /* ---------- HEADER ---------- */
@@ -146,16 +146,12 @@ function renderFooter() {
               <!-- TELEFON: Yeni numara eklemek için aynı yapıyı tekrarlayın -->
               <div class="footer-contact-item">
                 <i class="fas fa-phone"></i>
-                <a href="tel:+905323517791">0532 351 77 91</a>
-              </div>
-              <div class="footer-contact-item">
-                <i class="fas fa-phone"></i>
                 <a href="tel:+905398537970">0539 853 79 70</a>
               </div>
               <!-- E-POSTA -->
               <div class="footer-contact-item">
                 <i class="fas fa-envelope"></i>
-                <a href="mailto:ersacephe@gmail.com">ersacephe@gmail.com</a>
+                <a href="mailto:ersamimarlikofisi@gmail.com">ersamimarlikofisi@gmail.com</a>
               </div>
             </div>
           </div>

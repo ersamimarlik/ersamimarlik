@@ -16,7 +16,7 @@ const BLOG_ARTICLES = [
     id:       'cam-balkon-sistemleri',
     /* MAKALE GÖRSELİ: Değiştirmek için images/placeholders/ klasörüne görsel ekleyin */
     image:    'images/placeholders/blog-1.svg',
-    date:     '2024-03-15',
+    date:     '2026-12-22',
     readTime: { tr: '6 dk okuma', en: '6 min read', ar: '٦ دقائق قراءة' },
     category: { tr: 'Cam Sistemleri', en: 'Glass Systems', ar: 'أنظمة الزجاج' },
 
@@ -68,7 +68,7 @@ const BLOG_ARTICLES = [
         </ol>
 
         <blockquote>
-          Ersa Mimarlık olarak, her müşterimizin ihtiyacına özel cam balkon çözümleri sunuyoruz. 30 yılı aşkın deneyimimizle güvenilir ve estetik uygulamalar gerçekleştiriyoruz.
+          Ersa Mimarlık olarak, her müşterimizin ihtiyacına özel cam balkon çözümleri sunuyoruz. Projenize uygun, güvenilir ve estetik uygulamalar için sizinle birlikte çalışıyoruz.
         </blockquote>
 
         <h2>Cam Balkon Bakımı ve Uzun Ömür İpuçları</h2>
@@ -91,7 +91,7 @@ const BLOG_ARTICLES = [
         <p>There are several different glass balcony systems on the market. Double-glazed systems offer superior thermal and sound insulation. Single-glazed systems are more economical and suitable for mild climates. Sliding systems provide full open-air comfort in summer since the panels can be fully opened.</p>
 
         <h2>How to Choose the Right Glass Balcony?</h2>
-        <p>There are a few key criteria to consider when choosing a glass balcony: measure your balcony dimensions, consider the climate, pay attention to profile quality and work with an expert firm. At Ersa Architecture, we offer custom glass balcony solutions tailored to each client's needs with over 30 years of experience.</p>
+        <p>There are a few key criteria to consider when choosing a glass balcony: measure your balcony dimensions, consider the climate, pay attention to profile quality and work with an expert firm. At Ersa Architecture, we offer custom glass balcony solutions tailored to each client's needs.</p>
       `,
       ar: `
         <p>أصبحت أنظمة البلكون الزجاجي عنصرًا لا غنى عنه في المنازل الحديثة. فبمظهرها الجمالي واستخدامها العملي تحوّل شرفتك إلى مساحة معيشة مريحة صالحة للاستخدام طوال الفصول الأربعة.</p>
@@ -105,7 +105,7 @@ const BLOG_ARTICLES = [
         </ul>
 
         <h2>كيفية اختيار البلكون الزجاجي المناسب</h2>
-        <p>في إيرسا للعمارة، نقدم حلول بلكون زجاجي مخصصة تلبي احتياجات كل عميل بخبرة تزيد على 30 عامًا. الجودة والثقة والجمال في كل مشروع.</p>
+        <p>في إيرسا للعمارة، نقدم حلول بلكون زجاجي مخصصة تلبي احتياجات كل عميل. الجودة والثقة والجمال في كل مشروع.</p>
       `
     }
   },
@@ -115,7 +115,7 @@ const BLOG_ARTICLES = [
     id:       'giyotin-cam-sistemi',
     /* MAKALE GÖRSELİ: Değiştirmek için images/placeholders/ klasörüne görsel ekleyin */
     image:    'images/placeholders/blog-2.svg',
-    date:     '2024-02-20',
+    date:     '2026-12-22',
     readTime: { tr: '5 dk okuma', en: '5 min read', ar: '٥ دقائق قراءة' },
     category: { tr: 'Cam Sistemleri', en: 'Glass Systems', ar: 'أنظمة الزجاج' },
 
@@ -158,7 +158,7 @@ const BLOG_ARTICLES = [
         <p>Cam balkon sistemlerinde camlar genellikle yatay kayar ya da katlanır. Giyotin camda ise hareket dikey yöndedir. Bu fark, kullanım alanına ve estetiğe göre tercih yapar. Giyotin cam daha modern ve minimalist görünüm sunarken, cam balkon daha fazla ısı yalıtımı sağlayabilir.</p>
 
         <blockquote>
-          Ersa Mimarlık, Başakşehir ve İstanbul genelinde giyotin cam uygulamalarında uzman kadrosuyla kaliteli ve hızlı hizmet vermektedir.
+          Ersa Mimarlık, Başakşehir ve İstanbul genelinde giyotin cam uygulamalarında kaliteli hizmet vermektedir.
         </blockquote>
 
         <h2>Bakım ve Temizlik</h2>
@@ -198,7 +198,7 @@ const BLOG_ARTICLES = [
     id:       'mimari-proje-surecler',
     /* MAKALE GÖRSELİ: Değiştirmek için images/placeholders/ klasörüne görsel ekleyin */
     image:    'images/placeholders/blog-3.svg',
-    date:     '2024-01-10',
+    date:     '2026-12-22',
     readTime: { tr: '7 dk okuma', en: '7 min read', ar: '٧ دقائق قراءة' },
     category: { tr: 'Mimari', en: 'Architecture', ar: 'عمارة' },
 
@@ -260,7 +260,7 @@ const BLOG_ARTICLES = [
         <p>İnşaat aşamasında kullanılacak uygulama projeleri, ruhsat projesinden daha detaylıdır. Yüklenici firma bu projelere göre çalışır. Ersa Mimarlık, uygulama projesinin inşaatta bire bir hayata geçirilmesini kontrol eder.</p>
 
         <h2>Doğru Mimarı Seçmenin Önemi</h2>
-        <p>Mimari proje; sadece çizim değil, bir mühendislik ve sanat eseridir. Deneyimli bir mimarla çalışmak, uzun vadede hem zaman hem de para tasarrufu sağlar. Ersa Mimarlık, 30 yılı aşkın sektör tecrübesiyle İstanbul ve çevresinde güvenilir mimari hizmetler sunmaktadır. İletişime geçin, projeniz için ücretsiz ön görüşme yapalım.</p>
+        <p>Mimari proje; sadece çizim değil, bir mühendislik ve sanat eseridir. Deneyimli bir mimarla çalışmak, uzun vadede hem zaman hem de para tasarrufu sağlar. Ersa Mimarlık, İstanbul ve çevresinde güvenilir mimari hizmetler sunmaktadır. İletişime geçin, projeniz için ücretsiz ön görüşme yapalım.</p>
       `,
       en: `
         <p>Constructing a building is a multi-million investment. One of the most important stages of this process is the architectural project. A correctly prepared architectural project accelerates the permit process, optimises costs and brings your dream structure to life.</p>
@@ -299,7 +299,7 @@ const BLOG_ARTICLES = [
     id:       'aluminyum-dograma-rehberi',
     /* MAKALE GÖRSELİ: Değiştirmek için images/placeholders/ klasörüne görsel ekleyin */
     image:    'images/placeholders/blog-4.svg',
-    date:     '2023-12-05',
+    date:     '2026-12-22',
     readTime: { tr: '5 dk okuma', en: '5 min read', ar: '٥ دقائق قراءة' },
     category: { tr: 'Doğrama Sistemleri', en: 'Joinery Systems', ar: 'أنظمة النجارة' },
 
