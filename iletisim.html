@@ -25,6 +25,11 @@
       "addressRegion": "İstanbul",
       "addressCountry": "TR"
     },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 41.1178238,
+      "longitude": 28.7743851
+    },
     "telephone": "+905398537970",
     "email": "ersamimarlikofisi@gmail.com"
   }
@@ -151,14 +156,9 @@
           <div class="fade-in delay-2">
             <h3 data-i18n="map_title" style="margin-bottom:20px"></h3>
             <div class="map-wrapper">
-              <!-- HARİTA: Google Maps paylaşım linki veya embed kodu ile değiştirin.
-                   Kendi konumunuz için:
-                   1. maps.google.com'a gidin
-                   2. Konumunuzu bulun
-                   3. "Paylaş" → "Haritayı yerleştir" → iframe kodunu kopyalayın
-                   4. Aşağıdaki iframe src'yi o kodla değiştirin -->
+              <!-- HARİTA: Konum 41.1178238, 28.7743851 (ERSA MİMARLIK). Değiştirmek için iframe src içindeki koordinatları güncelleyin. -->
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.4825!2d28.7956!3d41.0888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDA1JzE5LjciTiAyOMKwNDcnNDQuMiJF!5e0!3m2!1str!2str!4v1704067200000!5m2!1str!2str"
+                src="https://maps.google.com/maps?q=41.1178238,28.7743851(ERSA%20M%C4%B0MARLIK)&hl=tr&z=17&output=embed"
                 width="100%"
                 height="460"
                 style="border:0;"
@@ -171,7 +171,7 @@
 
             <!-- Yol Tarifi Butonu -->
             <div style="margin-top:16px">
-              <a href="https://share.google/QLkpYr5nxNQl7COGk"
+              <a href="https://maps.app.goo.gl/PhcvZ3LxQwvoSLxb7"
                  target="_blank" rel="noopener"
                  class="btn btn-primary" style="width:100%;justify-content:center">
                 <i class="fas fa-directions"></i> Google Maps'te Aç
