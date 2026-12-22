@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <circle cx="100" cy="100" r="100" fill="#1E3F5A"/>
+  <circle cx="100" cy="100" r="100" fill="#5A1A29"/>
   <!-- Vücut -->
-  <ellipse cx="100" cy="160" rx="48" ry="30" fill="#0B1C2E"/>
-  <rect x="62" y="105" width="76" height="65" rx="20" fill="#152D45"/>
+  <ellipse cx="100" cy="160" rx="48" ry="30" fill="#2A0B12"/>
+  <rect x="62" y="105" width="76" height="65" rx="20" fill="#3E1019"/>
   <!-- Baş -->
   <circle cx="100" cy="80" r="36" fill="#E8C49A"/>
   <!-- Saç -->
@@ -14,5 +14,5 @@
   <ellipse cx="112" cy="82" rx="5" ry="6" fill="#2D1F1A"/>
   <path d="M90 96 Q100 104 110 96" stroke="#B87F6A" stroke-width="2" fill="none" stroke-linecap="round"/>
   <!-- Kıyafet / Toka -->
-  <rect x="85" y="118" width="30" height="4" rx="2" fill="#C9A020"/>
+  <rect x="85" y="118" width="30" height="4" rx="2" fill="#C8A27C"/>
 </svg>
