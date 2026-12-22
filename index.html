@@ -66,10 +66,9 @@
 
   <!-- ================================================
        HERO SLİDER
-       Slayt görsellerini değiştirmek için aşağıdaki
-       <img src="..."> yollarını güncelleyin.
+       Slaytlar fotoğrafsız, lacivert zemin üzerinde metinle gösterilir.
        ================================================ -->
-  <section class="hero" aria-label="Ana Görsel">
+  <section class="hero" aria-label="Ana Görsel" style="background:radial-gradient(ellipse at 80% 25%, rgba(201,160,32,.16) 0%, transparent 55%), linear-gradient(135deg, #0B1C2E 0%, #152D45 60%, #0B1C2E 100%)">
     <div class="slider-arrows">
       <button class="slider-arrow" id="sliderPrev" aria-label="Önceki"><i class="fas fa-chevron-left"></i></button>
       <button class="slider-arrow" id="sliderNext" aria-label="Sonraki"><i class="fas fa-chevron-right"></i></button>
@@ -77,8 +76,6 @@
 
     <!-- SLAYT 1 -->
     <div class="slide active">
-      <!-- HERO GÖRSELİ 1: images/uygulamalar/ klasöründen değiştirilebilir -->
-      <img class="slide-img" src="images/uygulamalar/dis-cephe1.jpeg" alt="Ersa Mimarlık — Cephe Uygulaması" loading="eager">
       <div class="slide-overlay"></div>
       <div class="slide-content">
         <div class="slide-text">
@@ -95,8 +92,6 @@
 
     <!-- SLAYT 2 -->
     <div class="slide">
-      <!-- HERO GÖRSELİ 2 -->
-      <img class="slide-img" src="images/uygulamalar/dis-cephe2.jpeg" alt="Ersa Mimarlık — Cam Sistemleri" loading="lazy">
       <div class="slide-overlay"></div>
       <div class="slide-content">
         <div class="slide-text">
@@ -113,8 +108,6 @@
 
     <!-- SLAYT 3 -->
     <div class="slide">
-      <!-- HERO GÖRSELİ 3 -->
-      <img class="slide-img" src="images/uygulamalar/dis-cephe3.jpeg" alt="Ersa Mimarlık — Mimari Projeler" loading="lazy">
       <div class="slide-overlay"></div>
       <div class="slide-content">
         <div class="slide-text">
@@ -131,8 +124,6 @@
 
     <!-- SLAYT 4 -->
     <div class="slide">
-      <!-- HERO GÖRSELİ 4 -->
-      <img class="slide-img" src="images/uygulamalar/dis-cephe4.jpeg" alt="Ersa Mimarlık — Mimari Bilgi ve Saha Deneyimi" loading="lazy">
       <div class="slide-overlay"></div>
       <div class="slide-content">
         <div class="slide-text">
@@ -274,55 +265,6 @@
         </div>
         <div style="text-align:center; margin-top:44px">
           <a href="hizmetler.html" class="btn btn-outline" data-i18n="btn_services"></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================
-         ÖRNEK PROJELER GALERİSİ
-         Görselleri images/uygulamalar/ klasöründen değiştirin
-         ================================================ -->
-    <section class="projects-section section-padding" aria-label="Projeler">
-      <div class="container">
-        <div class="section-header fade-in">
-          <h2 data-i18n="projects_title"></h2>
-          <p data-i18n="projects_desc"></p>
-        </div>
-        <div class="projects-grid">
-          <!-- PROJE GÖRSELLERİ: src değerlerini değiştirebilirsiniz -->
-          <div class="project-item fade-in">
-            <img src="images/uygulamalar/a.jpeg" alt="Proje 1" loading="lazy">
-            <div class="project-overlay">
-              <div class="project-info"><h4>Cam Cephe</h4><span>İstanbul</span></div>
-            </div>
-          </div>
-          <div class="project-item fade-in delay-1">
-            <img src="images/uygulamalar/b.jpeg" alt="Proje 2" loading="lazy">
-            <div class="project-overlay">
-              <div class="project-info"><h4>Cam Balkon</h4><span>Başakşehir</span></div>
-            </div>
-          </div>
-          <div class="project-item fade-in delay-2">
-            <img src="images/uygulamalar/c.jpeg" alt="Proje 3" loading="lazy">
-            <div class="project-overlay">
-              <div class="project-info"><h4>Alüminyum Doğrama</h4><span>İstanbul</span></div>
-            </div>
-          </div>
-          <div class="project-item fade-in delay-3">
-            <img src="images/uygulamalar/d.jpeg" alt="Proje 4" loading="lazy">
-            <div class="project-overlay">
-              <div class="project-info"><h4>Giyotin Cam</h4><span>Esenyurt</span></div>
-            </div>
-          </div>
-          <div class="project-item fade-in delay-4">
-            <img src="images/uygulamalar/e.jpeg" alt="Proje 5" loading="lazy">
-            <div class="project-overlay">
-              <div class="project-info"><h4>Ofis Bölme</h4><span>İkitelli</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="projects-cta fade-in">
-          <a href="hizmetler.html" class="btn btn-outline" style="border-color:var(--gold);color:var(--gold)" data-i18n="proj_all"></a>
         </div>
       </div>
     </section>
